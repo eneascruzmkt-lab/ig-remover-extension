@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "IG Remover",
+  "version": "3.0",
+  "description": "Unfollow Instagram users from a list",
+  "permissions": ["activeTab"],
+  "content_scripts": [{
+    "matches": ["*://www.instagram.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
+  "action": {
+    "default_icon": "icon.png"
+  }
+}
